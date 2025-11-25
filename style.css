@@ -7,7 +7,6 @@
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
-    text-fill-color: transparent;
     letter-spacing: 1px;
     animation: fadeUp 700ms cubic-bezier(.2,.9,.2,1) 350ms both;
 }
