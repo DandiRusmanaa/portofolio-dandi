@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Dandi Rusmana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header id="main-header">
+        <div class="container">
+            <div class="header-flex">
+                <h1><a class="brand" href="#home"><i class="fas fa-rocket"></i> Dandi</a></h1>
+                <nav id="navbar" role="navigation" aria-label="Main Navigation" class="navbar">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <div class="nav-dropdown">
+                        <button class="nav-link dropdown-toggle">Services <i class="fas fa-chevron-down"></i></button>
+                        <div class="dropdown-menu">
+                            <a href="#skills" class="dropdown-item">Skills & Expertise</a>
+                            <a href="#experience" class="dropdown-item">My Experience</a>
+                            <a href="#consulting" class="dropdown-item">Consulting</a>
+                        </div>
+                    </div>
+                    <a href="#experience" class="nav-link">Experience</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <input type="text" class="search-input" placeholder="Search..." aria-label="Search content">
+                        <button class="search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                    </div>
+                    <button class="notification-bell" aria-label="Notifications">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                    <button class="theme-toggle" aria-label="Toggle dark mode" title="Dark Mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="menu-toggle" aria-label="Toggle Navigation" aria-controls="navbar" aria-expanded="false">
+                        <i class="fas fa-bars" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Hero / Intro -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-inner">
+                <div class="hero-text">
+                    <div class="hero-badge">👋 Welcome to My Portfolio</div>
+                    <h2>Hello, I'm <span class="highlight">Dandi Rusmana</span></h2>
+                    <div class="hero-tagline">Tech Enthusiast!</div>
+                    <p class="hero-subtitle">Mahasiswa Teknik Informatika | Robotics Enthusiast | Network & Web Developer</p>
+                    <div class="hero-tags">
+                        <span class="tag"><i class="fas fa-robot"></i> Robotika</span>
+                        <span class="tag"><i class="fas fa-network-wired"></i> Jaringan</span>
+                        <span class="tag"><i class="fas fa-code"></i> Web Dev</span>
+                        <span class="tag"><i class="fas fa-microchip"></i> IoT</span>
+                    </div>
+                    <div class="hero-cta">
+                        <a class="btn btn-primary" href="#contact">
+                            <i class="fas fa-paper-plane"></i> Get In Touch
+                        </a>
+                        <a class="btn btn-secondary" href="#about">
+                            <i class="fas fa-arrow-down"></i> Learn More
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-photo">
+                    <div class="photo-frame">
+                        <img src="assets/foto-dandi.jpg" alt="Foto Dandi Rusmana" class="hero-photo-img">
+                        <div class="photo-glow"></div>
+                        <img src="assets/foto-home.png" alt="Dekorasi Tech" class="hero-decor" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section id="about" class="section-padding">
+            <div class="container content-area">
+                <h2 class="section-title">About Me 👋</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Halo, Saya Dandi Rusmana.</h3>
+                        <p>Saya adalah Mahasiswa Teknik Informatika Semester 5 dengan fokus pada bidang komputer dan jaringan. Saya memiliki kemampuan yang baik dalam menganalisis masalah teknis, melakukan komunikasi yang efektif, dan memiliki sifat teliti dalam setiap tugas.</p>
+                        <p>Saya mahir dalam mengoperasikan hardware dan software, serta memiliki pengalaman praktis dalam project prototype jaringan. Saya berhasil membangun dan mengelola jaringan di lingkungan sekolah, dan mengaplikasikan bahasa pemrograman seperti Python, JavaScript, C++, HTML, dan CSS untuk pengembangan aplikasi dan website.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="assets/foto-dandi.jpg" alt="Foto Dandi Rusmana" class="profile-photo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">Technical & Soft Skills 🛠️</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Keahlian Teknis</h3>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-microchip"></i> Robotika & IoT Prototyping</li>
+                            <li><i class="fas fa-cogs"></i> Electronics Prototyping</li>
+                            <li><i class="fas fa-network-wired"></i> Jaringan Komputer & Maintenance</li>
+                            <li><i class="fas fa-code"></i> HTML, CSS, JavaScript</li>
+                            <li><i class="fab fa-python"></i> Python & C++</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Keahlian Non-Teknis</h3>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-users"></i> Teamwork & Leadership</li>
+                            <li><i class="fas fa-tasks"></i> Project Management</li>
+                            <li><i class="fas fa-clock"></i> Time Management</li>
+                            <img src="assets/logo-kri.jpg" alt="KRI Logo" class="exp-logo large lightbox-trigger" loading="lazy" tabindex="0" role="button" aria-label="Buka logo KRI">
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">My Experience 🚀</h2>
+                <div class="timeline">
+                    <!-- 2024: Liaison Officer (KRI) -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">2024</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <img src="assets/logo-kri.jpg" alt="KRI Logo" class="exp-logo large lightbox-trigger" loading="lazy" tabindex="0" role="button" aria-label="Buka logo KRI">
+                                <div class="timeline-text">
+                                    <h4>Liaison Officer (LO)</h4>
+                                    <h5>Kontes Robot Indonesia (KRI)</h5>
+                                </div>
+                            </div>
+                            <ul>
+                                <li>Bertanggung jawab dalam <strong>mendampingi dan memfasilitasi</strong> tim peserta.</li>
+                                <li><strong>Mengkoordinasikan</strong> kebutuhan teknis dan logistik antara peserta dan panitia.</li>
+                                <li><strong>Memastikan</strong> kelancaran kegiatan selama kompetisi berlangsung.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 2022-Present: Anggota Aktif UKM Robot -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022-Present</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <img src="assets/logo-robot.jpg" alt="UKM Robot Logo" class="exp-logo lightbox-trigger" loading="lazy" tabindex="0" role="button" aria-label="Buka logo UKM Robot">
+                                <div class="timeline-text">
+                                    <h4>Anggota Aktif</h4>
+                                    <h5>UKM Robot Research</h5>
+                                </div>
+                            </div>
+                            <ul>
+                                <li>Terlibat aktif dalam kegiatan <strong>riset robotika</strong> dan pengembangan hardware.</li>
+                                <li>Implementasi <strong>sensor</strong> untuk kebutuhan robot edukasi dan kompetisi.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 2023: Pengembang PKM -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">2023</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <img src="assets/logo-kementrian.jpg" alt="PKM Logo" class="exp-logo lightbox-trigger" loading="lazy" tabindex="0" role="button" aria-label="Buka logo PKM">
+                                <div class="timeline-text">
+                                    <h4>Pengembang PKM</h4>
+                                    <h5>Sensor Navigasi untuk Pelari Tunanetra</h5>
+                                </div>
+                            </div>
+                            <ul>
+                                <li>Menciptakan dan mengembangkan <strong>prototype alat sensor</strong> berbasis mikrokontroler.</li>
+                                <li>Alat ini membantu mendeteksi <strong>arah lintasan dan rintangan</strong> saat berlari.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 2022: Magang Telkom -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <img src="assets/logo-telkom.jpg" alt="Telkom Logo" class="exp-logo small lightbox-trigger" loading="lazy" tabindex="0" role="button" aria-label="Buka logo Telkom">
+                                <div class="timeline-text">
+                                    <h4>Magang - Perbaikan Jaringan & Maintenance</h4>
+                                    <h5>Telkom Indonesia</h5>
+                                </div>
+                            </div>
+                            <ul>
+                                <li>Bertugas di bagian <strong>Perbaikan Jaringan</strong>.</li>
+                                <li>Menerima dan menindaklanjuti <strong>laporan gangguan jaringan</strong> dari pelanggan.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="consulting" class="section-padding consulting-section bg-light">
+            <div class="container">
+                <h2 class="section-title">Consulting <i class="fas fa-lightbulb"></i></h2>
+                <p class="consulting-intro">Saya siap membantu Anda mengembangkan solusi digital, otomasi, dan teknologi untuk bisnis, organisasi, atau project Anda. Berikut beberapa layanan konsultasi yang saya tawarkan:</p>
+                <div class="consulting-cards">
+                    <div class="consulting-card">
+                        <div class="consulting-icon"><i class="fas fa-network-wired"></i></div>
+                        <h3>IT & Network Consulting</h3>
+                        <p>Solusi perancangan, pengembangan, dan troubleshooting jaringan komputer, server, dan infrastruktur IT untuk kebutuhan bisnis dan edukasi.</p>
+                    </div>
+                    <div class="consulting-card">
+                        <div class="consulting-icon"><i class="fas fa-robot"></i></div>
+                        <h3>Robotics & IoT</h3>
+                        <p>Konsultasi pengembangan sistem robotika, sensor, dan Internet of Things (IoT) untuk otomasi, riset, dan prototyping.</p>
+                    </div>
+                    <div class="consulting-card">
+                        <div class="consulting-icon"><i class="fas fa-code"></i></div>
+                        <h3>Web & App Development</h3>
+                        <p>Pembuatan website, aplikasi, dan integrasi sistem digital yang responsif, modern, dan sesuai kebutuhan Anda.</p>
+                    </div>
+                </div>
+                <div class="consulting-cta">
+                    <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Konsultasi Sekarang</a>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">Get In Touch 📧</h2>
+                <p class="contact-intro">Saya terbuka untuk kolaborasi dan peluang baru. Silakan hubungi saya melalui kontak di bawah ini:</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email</h4>
+                        <p><a href="mailto:dandiirusmana@gmail.com">dandiirusmana@gmail.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <h4>Telepon</h4>
+                        <p>+62 856 4366 9703</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-instagram"></i>
+                        <h4>Instagram</h4>
+                        <p><a href="https://instagram.com/dandiiirusmana" target="_blank">@dandiiirusmana</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Dandi Rusmana Portofolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Lightbox overlay (used by script.js) -->
+    <div class="lightbox-overlay" aria-hidden="true" role="dialog" aria-label="Image preview">
+        <button class="lightbox-close" aria-label="Close preview">×</button>
+        <img class="lightbox-img" src="" alt="">
+        <p class="lightbox-caption" aria-hidden="false"></p>
+    </div>
+</body>
+</html>
