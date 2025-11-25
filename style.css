@@ -12,27 +12,35 @@
     animation: fadeUp 700ms cubic-bezier(.2,.9,.2,1) 350ms both;
 }
 
-/* Dekorasi foto-home di hero */
+/* Dekorasi di hero (icon dengan animasi) */
 .hero-decor {
     position: absolute;
-    bottom: -30px;
-    right: -40px;
-    width: 120px;
-    max-width: 40vw;
-    opacity: 0.92;
-    z-index: 1;
-    filter: drop-shadow(0 8px 32px rgba(102,126,234,0.18));
+    bottom: 15px;
+    right: -15px;
+    font-size: 4.5rem;
+    color: #667eea;
+    opacity: 0.25;
+    z-index: 0;
+    animation: float-decor 4s ease-in-out infinite, spin-slow 8s linear infinite;
     pointer-events: none;
-    transition: transform 0.3s cubic-bezier(.4,0,.2,1);
 }
-.photo-frame:hover .hero-decor {
-    transform: scale(1.07) rotate(-2deg);
+
+@keyframes float-decor {
+    0%, 100% { transform: translateY(0px) scale(1); }
+    50% { transform: translateY(-25px) scale(1.1); }
 }
+
+@keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
 @media (max-width: 900px) {
     .hero-decor {
-        width: 80px;
-        bottom: -18px;
-        right: -10px;
+        font-size: 3.5rem;
+        bottom: 5px;
+        right: -25px;
+        opacity: 0.15;
     }
 }
 /* --- Consulting Section --- */
